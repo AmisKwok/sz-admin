@@ -107,6 +107,27 @@ export const useAuthStore = defineStore('auth', () => {
         menuTypeCd: '1002002'
       },
       {
+        id: 'like-statistics',
+        pid: '0',
+        path: '/like/statistics',
+        name: 'LikeStatistics',
+        sort: 550,
+        component: '/like/statistics/index',
+        meta: {
+          icon: 'Star',
+          title: '点赞统计',
+          isLink: '',
+          isHidden: 'F',
+          isFull: 'F',
+          isAffix: 'F',
+          isKeepAlive: 'F',
+          useDataScope: 'F'
+        },
+        children: [],
+        permissions: '',
+        menuTypeCd: '1002002'
+      },
+      {
         id: 'c0a0eba2922346b0b8ae9d4dd951498e',
         pid: '0',
         path: '/about/index',
